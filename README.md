@@ -17,9 +17,10 @@ The extension adds a new item in the browser context menu that allows you to:
 
 ## Install new v3 extension
 
-The new versions are not on the store yet, so if you want to install them right away you can download the [chrome](https://github.com/chibisafe/chibisafe-extension/actions/runs/22151355045/artifacts/5560202790) or the [firefox](https://github.com/chibisafe/chibisafe-extension/actions/runs/22151355045/artifacts/5560202909) version, unzip them, and load them as an unpackaged extension on your browser.
+Download the ZIP for your browser from **Assets** on the [latest GitHub release](https://github.com/chibisafe/browser-extension/releases/latest) and unzip it.
 
-These versions were built by a [GitHub workflow](https://github.com/chibisafe/chibisafe-extension/actions/runs/22151355045)
+- **Chrome** (`-chrome.zip`) Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the extracted folder.
+- **Firefox** (`-firefox.zip`) Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select `manifest.json` in the extracted folder. Firefox removes temporary add-ons when you restart it.
 
 ## Install old v2 version
 
